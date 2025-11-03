@@ -1,0 +1,83 @@
+body {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdjsSW8o4by7so5c5GB9iTJBfCw3H98jYY_w&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+.one {
+    margin: 0 auto;
+    width: 700px;
+    border-image: url("images/dots.gif")11 11 11 11 stretch;
+}
+
+fieldset {
+    width: 600px;
+    margin: 100px;
+    padding: 50px;
+    height: 100%;
+    border: 30px solid ;
+    color: rgb(79, 86, 92);
+    background-color: aliceblue;
+    border-image: url(https://www.pngmart.com/files/5/Pink-Border-Frame-PNG-Photos.png) 60 round;
+    font-size: 20px;
+}
+
+input {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #F6CBF4;
+    border: none;
+    border-color: aliceblue;
+    box-shadow: 3px 4px 4px rgb(218, 111, 186);
+    font-size: 20px;
+}
+
+::placeholder {
+    color:  rgb(79, 86, 92);
+    padding: 40px;
+}
+
+button {
+    background-color: #F6CBF4;
+    border-color: aliceblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+select {
+    background-color: #F6CBF4;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:  rgb(79, 86, 92);
+}
+fieldset:hover{
+    box-shadow: rgba(240, 46, 170, 0.4) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+    text-decoration: underline;
+    text-shadow: 2px 3px 2px  rgb(175, 190, 204);
+    font-family: cursive;
+    border: 10px  rgb(236, 93, 160); 
+}
+button:hover{
+    box-shadow: 3px 4px 4px rgb(218, 111, 186);
+    background-color: #ec75e6;
+}
+input:hover{
+    box-shadow: 3px 4px 4px rgb(218, 111, 186);
+    background-color: #ec75e6;
+}
+.two{
+   background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG67Efj5AKtih_9fz4336mRP77d5rOyncgCA&s");
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left;
+    display: inline-block;
+    width: 200px;
+}
+input[type="radio"] {
+    accent-color: rgb(228, 67, 134);
+}
+
+.four{
+    width: none;
+    font-size: 0%;
+}
+
